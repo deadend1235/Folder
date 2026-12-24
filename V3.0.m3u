@@ -1,0 +1,682 @@
+#EXTM3U
+#PLAYLIST:Arryadia
+# Built with the CODECS.COM Playlist Builder
+
+#EXTINF:0 tvg-country="SA" group-title="Bein v5.3",Al Quran Al Kareem TV (360p)
+https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/RLrMBlm.png" group-title="Bein v5.3",beIN Sports (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="Bein v5.3",beIN Sports 1 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/vUJZSvs.png" group-title="Bein v5.3",beIN Sports 2 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/UYSMao3.png" group-title="Bein v5.3",beIN Sports 3 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/vwAgJNi.png" group-title="Bein v5.3",beIN Sports 4 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/2Rha5aY.png" group-title="Bein v5.3",beIN Sports 5 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/0wBdLYb.png" group-title="Bein v5.3",beIN Sports 6 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/iODFwZi.png" group-title="Bein v5.3",beIN Sports 7 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/CaFEyVn.png" group-title="Bein v5.3",beIN Sports 8 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="QA" tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="Bein v5.3",beIN Movies 2 Action (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="QA" tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="Bein v5.3",beIN Movies 1 Premiere (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="QA" tvg-logo="https://i.imgur.com/STmIWSa.png" group-title="Bein v5.3",beIN Movies 3 Drama (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="QA" tvg-logo="https://i.imgur.com/CjFA3mj.png" group-title="Bein v5.3",beIN Movies 4 Family (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="QA" tvg-logo="https://i.imgur.com/nCkbPOD.png" group-title="Bein v5.3",beIN Series 1 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="QA" tvg-logo="https://i.imgur.com/c0B8bmf.png" group-title="Bein v5.3",beIN Series 2 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/d6AGFro.png" group-title="Bein v5.3",beIN Drama 1 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/Iqvl7GS.png" group-title="Bein v5.3",beIN Gourmet (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:-1 group-title="Bein v5.3",BEIN MAX 1
+http://31.43.191.125:8080/VIP01486171803935884/c22fa457d49b/835
+
+#EXTINF:-1 group-title="Bein v5.3",BEIN MAX 2
+http://31.43.191.125:8080/VIP01486171803935884/c22fa457d49b/836
+
+#EXTINF:-1 group-title="Bein v5.3",BEIN MAX 3
+http://31.43.191.125:8080/VIP01486171803935884/c22fa457d49b/837
+
+#EXTINF:-1 group-title="Bein v5.3",BEIN MAX 4
+http://31.43.191.125:8080/VIP01486171803935884/c22fa457d49b/838
+
+#EXTINF:-1 group-title="Bein v5.3",BEIN MAX 6
+http://31.43.191.125:8080/VIP01486171803935884/c22fa457d49b/840
+
+#EXTINF:-1 group-title="Bein v5.3",bein 1 hevc
+http://fastopen.live:8080/MarcelH24/izWUJHI4o9/18801
+
+#EXTINF:-1 group-title="Bein v5.3",bein 2 hevc
+http://fastopen.live:8080/MarcelH24/izWUJHI4o9/18800
+
+#EXTINF:-1 group-title="Bein v5.3",bein 3 hevc
+http://fastopen.live:8080/MarcelH24/izWUJHI4o9/18796
+
+#EXTINF:-1 group-title="Bein v5.3",bein 4 hevc
+http://fastopen.live:8080/MarcelH24/izWUJHI4o9/18792
+
+#EXTINF:-1 group-title="Bein v5.3",bein 5 hevc
+http://fastopen.live:8080/MarcelH24/izWUJHI4o9/18789
+
+#EXTINF:-1 group-title="Bein v5.3",bein 6 hevc
+http://fastopen.live:8080/MarcelH24/izWUJHI4o9/18787
+
+#EXTINF:-1 group-title="Bein v5.3",bein 7 hevc
+http://fastopen.live:8080/MarcelH24/izWUJHI4o9/18785
+
+#EXTINF:-1 group-title="Bein v5.3",BEIN 1 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+
+#EXTINF:-1 group-title="Bein v5.3",BEIN 2 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+
+#EXTINF:-1 group-title="Bein v5.3",BEIN 3 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+
+#EXTINF:-1 group-title="Bein v5.3",BEIN 4 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+
+#EXTINF:-1 group-title="Bein v5.3",BEIN 5 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+
+#EXTINF:-1 group-title="Bein v5.3",BEIN 6 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+
+#EXTINF:-1 group-title="Bein v5.3",BEIN 7 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+
+#EXTINF:-1 group-title="Bein v5.3",BEIN 8 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+
+#EXTINF:-1 group-title="Bein v5.3",bein 1 SD
+http://31.43.191.125:8080/VIP01486171803935884/c22fa457d49b/841
+
+#EXTINF:-1 group-title="Bein v5.3",bein 2 SD
+http://31.43.191.125:8080/VIP01486171803935884/c22fa457d49b/842
+
+#EXTINF:-1 group-title="Bein v5.3",bein 3 SD
+http://31.43.191.125:8080/VIP01486171803935884/c22fa457d49b/843
+
+#EXTINF:-1 group-title="Bein v5.3",bein 4 SD
+http://31.43.191.125:8080/VIP01486171803935884/c22fa457d49b/844
+
+#EXTINF:-1 group-title="Bein v5.3",bein 5 SD
+http://31.43.191.125:8080/VIP01486171803935884/c22fa457d49b/845
+
+#EXTINF:-1 group-title="Bein v5.3",bein 6 SD
+http://31.43.191.125:8080/VIP01486171803935884/c22fa457d49b/846
+
+#EXTINF:-1 group-title="Bein v5.3",bein 7 SD
+http://31.43.191.125:8080/VIP01486171803935884/c22fa457d49b/847
+
+#EXTINF:-1 group-title="Bein v5.3",bein 1 SD Premium
+http://31.43.191.125:8080/VIP01486171803935884/c22fa457d49b/853
+
+#EXTINF:-1 group-title="Bein v5.3",bein 2 SD Premium
+http://31.43.191.125:8080/VIP01486171803935884/c22fa457d49b/854
+
+#EXTINF:-1 group-title="Bein v5.3",bein 3 SD Premium
+http://31.43.191.125:8080/VIP01486171803935884/c22fa457d49b/854
+
+#EXTINF:-1 group-title="Bein v5.3",bein 1 SD EXTRA
+http://fastopen.live:8080/MarcelH24/izWUJHI4o9/75000
+
+#EXTINF:-1 group-title="Bein v5.3",bein 2 SD EXTRA
+http://fastopen.live:8080/MarcelH24/izWUJHI4o9/75001
+
+#EXTINF:-1 group-title="Bein v5.3",bein 3 SD EXTRA
+http://fastopen.live:8080/MarcelH24/izWUJHI4o9/75002
+
+#EXTINF:-1 group-title="Bein v5.3",bein 4 SD EXTRA
+http://fastopen.live:8080/MarcelH24/izWUJHI4o9/75003
+
+#EXTINF:-1 group-title="Bein v5.3",bein 5 SD EXTRA
+http://fastopen.live:8080/MarcelH24/izWUJHI4o9/75004
+
+#EXTINF:-1 group-title="Bein v5.3",bein 6 SD EXTRA
+http://fastopen.live:8080/MarcelH24/izWUJHI4o9/75005
+
+#EXTINF:-1 group-title="Bein v5.3",bein 7 SD EXTRA
+http://fastopen.live:8080/MarcelH24/izWUJHI4o9/75006
+
+#EXTINF:-1 group-title="Bein v5.3",bein 1 SD Premium EXTRA
+http://fastopen.live:8080/MarcelH24/izWUJHI4o9/75007
+
+#EXTINF:-1 group-title="Bein v5.3",bein 2 SD Premium EXTRA
+http://fastopen.live:8080/MarcelH24/izWUJHI4o9/75008
+
+#EXTINF:-1 group-title="Bein v5.3",bein 3 SD Premium EXTRA
+http://fastopen.live:8080/MarcelH24/izWUJHI4o9/75009
+
+#EXTINF:0 tvg-country="DZ;BH;IQ;SA" tvg-logo="https://i.imgur.com/fRWaDyF.png" group-title="Bein v5.3",MBC 5 (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="DZ;BH;PS" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/0/06/RTarabic.jpg/512px-RTarabic.jpg" group-title="Bein v5.3",RT Arabic (1080p) [Geo-blocked]
+https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="AE" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="Bein v5.3",MBC 1
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="AE" group-title="Bein v5.3",MBC 3 (1080p)
+http://185.9.2.18/chid_376/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="AE" group-title="Bein v5.3",MBC Action (1080p)
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="AE" tvg-logo="https://i.imgur.com/SWa6PX4.png" group-title="Bein v5.3",MBC+ Power (1080p)
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="QA" tvg-logo="https://i.imgur.com/7woV4Cz.png" group-title="Bein v5.3",Baraem (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="QA" tvg-logo="https://i.imgur.com/ZNjQzR5.png" group-title="Bein v5.3",beIN Sports News (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="QA" tvg-logo="https://i.imgur.com/O9lTxQA.png" group-title="Bein v5.3",beIN Sports Xtra 1 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="QA" tvg-logo="https://i.imgur.com/08Y2CW1.png" group-title="Bein v5.3",beIN Sports Xtra 2 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="SA" tvg-logo="https://i.imgur.com/cTLj7Yt.png" group-title="Bein v5.3",Aflam (1080p)
+https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="SA" group-title="Bein v5.3",Al Quran Al Kareem TV (360p)
+https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="SA" group-title="Bein v5.3",Iqraa Arabic (1080p) [Not 24/7]
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="SA" tvg-logo="https://i.imgur.com/HPVsIa4.png" group-title="Bein v5.3",Iqraa Quran (1080p)
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="SA" group-title="Bein v5.3",MBC Mood (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="SA" group-title="Bein v5.3",Movies Action (1080p)
+https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="SA" group-title="Bein v5.3",Movies Thriller (1080p)
+https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="SA" tvg-logo="https://i.imgur.com/pGgp38I.png" group-title="Bein v5.3",Rotana Cinema KSA (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="SA" tvg-logo="https://i.imgur.com/pMMUvkt.png" group-title="Bein v5.3",Rotana Classic (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="SA" group-title="Bein v5.3",Rotana Clip (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="SA" group-title="Bein v5.3",Rotana FM KSA (720p)
+rtmp://live.restream.io/pull/play_320121_94512612fd0e084bd284?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="SA" tvg-logo="https://i.imgur.com/2zFQbQi.png" group-title="Bein v5.3",Rotana Music
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="EG" group-title="Bein v5.3",MBC Masr (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="EG" group-title="Bein v5.3",MBC Masr 2 (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="EG" tvg-logo="https://media0070.elcinema.com/tvguide/1399_1.png" group-title="Bein v5.3",MBC Masr Drama (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="IN" group-title="Bein v5.3",MBC TV (576p)
+https://cdn.pishow.tv/ott/live/1017/master.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="IQ" group-title="Bein v5.3",MBC Iraq (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/n9mSHuP.png" group-title="Bein v5.3",MBC 2 (1080p)
+http://185.9.2.18/chid_375/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-title="Bein v5.3",MBC 3 (1080p)
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/OWZAghw.png" group-title="Bein v5.3",MBC Action (1080p)
+http://185.9.2.18/chid_378/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/A02CptP.png" group-title="Bein v5.3",MBC Max (1080p)
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/lxWdjXG.png" group-title="Bein v5.3",MBC+ Drama (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/SfA0YaR.png" group-title="Bein v5.3",MBC+ Variety (1080p)
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="US" group-title="Bein v5.3",UFC (1080p) [Geo-blocked]
+https://pb-ljudrmfw5j68n.akamaized.net/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:-1 group-title="Bein v5.3",2M
+http://185.9.2.18/chid_218/index.m3u8
+
+#EXTINF:-1 group-title="Bein v5.3",2M MENA
+http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8
+
+#EXTINF:-1 group-title="Bein v5.3",2M MONDE
+https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8
+
+#EXTINF:-1 group-title="Bein v5.3",2M MONDE V2
+https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
+
+#EXTINF:-1 group-title="Bein v5.3",2M MONDE V3
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8
+
+#EXTINF:-1 group-title="Bein v5.3",AFLAM TV
+http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
+
+#EXTINF:-1 tvg-id="2M.ma@SD" tvg-logo="https://i.imgur.com/PJYTfHi.png" group-title="Bein v5.3",2M (576p)
+http://185.9.2.18/chid_218/index.m3u8
+
+#EXTINF:-1 tvg-id="2MMonde.ma@SD" tvg-logo="https://i.imgur.com/MvpntzA.png" group-title="Bein v5.3",2M Monde (360p)
+https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8
+
+#EXTINF:-1 tvg-id="2MMonde.ma@Plus1" tvg-logo="https://i.imgur.com/MvpntzA.png" group-title="Bein v5.3",2M Monde +1 (1080p)
+https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
+
+#EXTINF:-1 tvg-id="2MMonde.ma@HD" tvg-logo="https://i.imgur.com/MvpntzA.png" group-title="Bein v5.3",2M Monde HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AflamTV.ma@SD" tvg-logo="https://i.imgur.com/XqQxO9J.png" group-title="Bein v5.3",Aflam TV (720p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
+
+#EXTINF:-1 tvg-id="AlMaghribia.ma@SD" tvg-logo="https://i.imgur.com/7GaahYh.png" group-title="Bein v5.3",Al Maghribia (1080p)
+http://185.9.2.18/chid_205/index.m3u8
+
+#EXTINF:-1 tvg-id="Arryadia.ma@SD" tvg-logo="https://i.imgur.com/XjzK3gZ.png" group-title="Bein v5.3",Arryadia (720p)
+http://149.100.11.252:8000/play/a065/index.m3u8
+
+#EXTINF:-1 tvg-id="ChadaTV.ma@SD" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png" group-title="Bein v5.3",Chada TV (720p)
+https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
+
+#EXTINF:-1 tvg-id="CNA.dz@SD" tvg-logo="https://i.imgur.com/Ki3ySUE.png" group-title="Bein v5.3",CNA (Algeria) (360p) [Not 24/7]
+https://live.creacast.com/cna/stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="LaayouneTV.ma@SD" tvg-logo="https://www.snrt.ma/sites/default/files/2023-04/laayoune.png" group-title="Bein v5.3",Laayoune TV (720p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8
+
+#EXTINF:-1 tvg-id="MBC5.ae@SD" tvg-logo="https://i.imgur.com/fRWaDyF.png" group-title="Bein v5.3",MBC 5 (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+
+#EXTINF:-1 tvg-id="Medi1TVAfrique.ma@SD" tvg-logo="https://i.imgur.com/a20DHnj.png" group-title="Bein v5.3",Medi1TV Afrique (1080p)
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Medi1TVArabic.ma@SD" tvg-logo="https://i.imgur.com/3YsZPY6.jpeg" group-title="Bein v5.3",Medi1TV Arabic (1080p)
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Medi1TVMaghreb.ma@SD" tvg-logo="https://i.imgur.com/F5OFQsp.jpeg" group-title="Bein v5.3",Medi1TV Maghreb (1080p)
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TamazightTV.ma@SD" tvg-logo="https://i.imgur.com/fm6S7we.png" group-title="Bein v5.3",Tamazight TV (576p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tamazight/index.m3u8
+
+#EXTINF:-1 tvg-id="TeleMaroc.ma@SD" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Tele_Maroc_900x800_ffdee4d2e4.png" group-title="Bein v5.3",Tele Maroc (1080p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
+
+#EXTINF:0 tvg-country="" tvg-logo="https://content.osn.com/logo/channel/cropped/RUS.png" group-title="Bein v5.3",RT Arabic (1080p) [Geo-blocked]
+https://rt-arb.rttv.com/live/rtarab/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="MY" tvg-logo="https://dailyfreeiptvlist.com/my" group-title="Bein v5.3",ZEE ALWAN (1280×720)
+http://ns8.indexforce.com:1935/alsharqiyalive/mystream/chunklist_w199117921.m3u8?checkedby:dailyfreeiptvlist.com&checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="MA" group-title="Bein v5.3",2M (576p)
+http://185.9.2.18/chid_218/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="MA" tvg-logo="https://i.imgur.com/MvpntzA.png" group-title="Bein v5.3",2M Monde +1 (1080p)
+https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="MA" tvg-logo="https://i.imgur.com/MvpntzA.png" group-title="Bein v5.3",2M Monde HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/PJYTfHi.png" group-title="Bein v5.3",2M MENA (576p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="MA" tvg-logo="https://i.imgur.com/XqQxO9J.png" group-title="Bein v5.3",Aflam TV (720p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="MA" group-title="Bein v5.3",Arryadia (720p)
+http://149.100.11.252:8000/play/a065/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="MA" group-title="Bein v5.3",Chada TV (576p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/chada/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="MA" group-title="Bein v5.3",Chada TV (720p)
+https://edge19.vedge.infomaniak.com/livecast/ik:chadatv/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="MA" group-title="Bein v5.3",Chada TV (720p)
+https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="MA" tvg-logo="https://www.snrt.ma/sites/default/files/2023-04/laayoune.png" group-title="Bein v5.3",Laayoune TV (720p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="MA" group-title="Bein v5.3",Medi 1 TV Arabic (DVR) (1080p)
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist_dvr.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="MA" group-title="Bein v5.3",Medi 1 TV Maghreb (DVR) (1080p)
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist_dvr.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="MA" tvg-logo="https://i.imgur.com/fm6S7we.png" group-title="Bein v5.3",Tamazight TV (576p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tamazight/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="MA" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Tele_Maroc_900x800_ffdee4d2e4.png" group-title="Bein v5.3",Tele Maroc (1080p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="DZ;EG;MA;US" tvg-logo="https://i.imgur.com/1S4Y4xC.png" group-title="Bein v5.3",ABN Africa (480p)
+https://mediaserver.abnvideos.com/streams/abnafrica.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="DZ;AO;EG;MA" tvg-logo="https://i.imgur.com/YWIJdai.png" group-title="Bein v5.3",Africa 24 English (1080p),Africa 24 Sport (1080p)
+https://edge17.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="DZ" tvg-logo="https://i.imgur.com/7bRVpnu.png" group-title="Bein v5.3",Al Jazeera (1080p)
+https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="DZ" tvg-logo="https://i.imgur.com/5dNJlLo.png" group-title="Bein v5.3",Al Jazeera Documentary (1080p) [Geo-blocked]
+https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="DZ" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/9/9a/Aljazeera_Mubasher.svg/512px-Aljazeera_Mubasher.svg.png" group-title="Bein v5.3",Al Jazeera Mubasher (1080p)
+https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="UN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png" group-title="Bein v5.3",Cartoon Network Arabic
+http://149.100.11.252:8000/play/a056/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.1.SD NEW
+http://proiptv.tn:1234/46021434/15839454/9194
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.2.SD NEW
+http://proiptv.tn:1234/46021434/15839454/9195
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.3.SD NEW
+http://proiptv.tn:1234/46021434/15839454/9196
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.4.SD NEW
+http://proiptv.tn:1234/46021434/15839454/9197
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.5.SD NEW
+http://proiptv.tn:1234/46021434/15839454/9198
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.6.SD NEW
+http://proiptv.tn:1234/46021434/15839454/9199
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.7.SD NEW
+http://proiptv.tn:1234/46021434/15839454/9200
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.8.SD NEW
+http://proiptv.tn:1234/46021434/15839454/9201
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.9.SD NEW
+http://proiptv.tn:1234/46021434/15839454/9202
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.1.4K NEW
+http://proiptv.tn:1234/46021434/15839454/607
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.2.4K NEW
+http://proiptv.tn:1234/46021434/15839454/608
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.3.4K NEW
+http://proiptv.tn:1234/46021434/15839454/609
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.4.4K NEW
+http://proiptv.tn:1234/46021434/15839454/610
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.5.4K NEW
+http://proiptv.tn:1234/46021434/15839454/612
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.6.4K NEW
+http://proiptv.tn:1234/46021434/15839454/613
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.7.4K NEW
+http://proiptv.tn:1234/46021434/15839454/614
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.8.4K NEW
+http://proiptv.tn:1234/46021434/15839454/604
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.9.4K NEW
+http://proiptv.tn:1234/46021434/15839454/605
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Drama NEW
+http://proiptv.tn:1234/46021434/15839454/11
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Series.1 NEW
+http://proiptv.tn:1234/46021434/15839454/517
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Series.2 NEW
+http://proiptv.tn:1234/46021434/15839454/678
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Movies.1 NEW
+http://proiptv.tn:1234/46021434/15839454/520
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Movies.2 NEW
+http://proiptv.tn:1234/46021434/15839454/519
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Movies.3 NEW
+http://proiptv.tn:1234/46021434/15839454/13
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Movies.4 NEW
+http://proiptv.tn:1234/46021434/15839454/16
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Fox.Action NEW
+http://proiptv.tn:1234/46021434/15839454/680
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Fox.Crime NEW
+http://proiptv.tn:1234/46021434/15839454/681
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Fox.Life NEW
+http://proiptv.tn:1234/46021434/15839454/682
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Fox.Movies NEW
+http://proiptv.tn:1234/46021434/15839454/683
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Fox.Rewayat NEW
+http://proiptv.tn:1234/46021434/15839454/684
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Star.Movies NEW
+http://proiptv.tn:1234/46021434/15839454/688
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Star.World NEW
+http://proiptv.tn:1234/46021434/15839454/689
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Fatafeat NEW
+http://proiptv.tn:1234/46021434/15839454/692
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Gourmet NEW
+http://proiptv.tn:1234/46021434/15839454/702
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Nat.Geo NEW
+http://proiptv.tn:1234/46021434/15839454/704
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Nat.geo.Wild NEW
+http://proiptv.tn:1234/46021434/15839454/708
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.BBC.Earth NEW
+http://proiptv.tn:1234/46021434/15839454/691
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Baraem NEW
+http://proiptv.tn:1234/46021434/15839454/690
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Baby NEW
+http://proiptv.tn:1234/46021434/15839454/679
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Jeem NEW
+http://proiptv.tn:1234/46021434/15839454/703
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.beJunior NEW
+http://proiptv.tn:1234/46021434/15839454/51
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Drama.4K NEW
+http://proiptv.tn:1234/46021434/15839454/709
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Series.1.4K NEW
+http://proiptv.tn:1234/46021434/15839454/712
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Series.2.4K NEW
+http://proiptv.tn:1234/46021434/15839454/719
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Movies.1.4K NEW
+http://proiptv.tn:1234/46021434/15839454/721
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Movies.2.4K NEW
+http://proiptv.tn:1234/46021434/15839454/723
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Movies.3.4K NEW
+http://proiptv.tn:1234/46021434/15839454/725
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Movies.4.4K NEW
+http://proiptv.tn:1234/46021434/15839454/726
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Fox.Crime.4K NEW
+http://proiptv.tn:1234/46021434/15839454/729
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Fox.Life.4K NEW
+http://proiptv.tn:1234/46021434/15839454/731
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Fox.Action.4K NEW
+http://proiptv.tn:1234/46021434/15839454/734
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Fox.Movies.4K NEW
+http://proiptv.tn:1234/46021434/15839454/747
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Fox.Rewayat.4K NEW
+http://proiptv.tn:1234/46021434/15839454/752
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Fatafeat.4K NEW
+http://proiptv.tn:1234/46021434/15839454/766
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Gourmet.4K NEW
+http://proiptv.tn:1234/46021434/15839454/767
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.BBC.Earth.4K NEW
+http://proiptv.tn:1234/46021434/15839454/765
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Baraem.4K NEW
+http://proiptv.tn:1234/46021434/15839454/754
+
+#EXTINF:-1 group-title="Bein v5.3",beIN.Jeem.4K NEW
+http://proiptv.tn:1234/46021434/15839454/775
+
+#EXTINF:-1 group-title="Bein v5.3",---MBC--- NEW
+http://proiptv.tn:1234/46021434/15839454/8006
+
+#EXTINF:-1 group-title="Bein v5.3",ar: MBC.1 NEW
+http://proiptv.tn:1234/46021434/15839454/827
+
+#EXTINF:-1 group-title="Bein v5.3",ar: MBC.2 NEW
+http://proiptv.tn:1234/46021434/15839454/31
+
+#EXTINF:-1 group-title="Bein v5.3",ar: MBC.3 NEW
+http://proiptv.tn:1234/46021434/15839454/32
+
+#EXTINF:-1 group-title="Bein v5.3",ar: MBC.4 NEW
+http://proiptv.tn:1234/46021434/15839454/33
+
+#EXTINF:-1 group-title="Bein v5.3",ar: MBC.5 NEW
+http://proiptv.tn:1234/46021434/15839454/30
+
+#EXTINF:-1 group-title="Bein v5.3",ar: MBC.Action NEW
+http://proiptv.tn:1234/46021434/15839454/34
+
+#EXTINF:-1 group-title="Bein v5.3",ar: MBC.Bollywood NEW
+http://proiptv.tn:1234/46021434/15839454/35
+
+#EXTINF:-1 group-title="Bein v5.3",ar: MBC.Drama NEW
+http://proiptv.tn:1234/46021434/15839454/36
+
+#EXTINF:-1 group-title="Bein v5.3",ar: MBC+.Drama NEW
+http://proiptv.tn:1234/46021434/15839454/9268
+
+#EXTINF:-1 group-title="Bein v5.3",ar: MBC.Iraq NEW
+http://proiptv.tn:1234/46021434/15839454/1037
+
+#EXTINF:-1 group-title="Bein v5.3",ar: MBC.Masr NEW
+http://proiptv.tn:1234/46021434/15839454/37
+
+#EXTINF:-1 group-title="Bein v5.3",ar: MBC.Masr.2 NEW
+http://proiptv.tn:1234/46021434/15839454/480
+
+#EXTINF:-1 group-title="Bein v5.3",ar: MBC.Max NEW
+http://proiptv.tn:1234/46021434/15839454/38
+
+#EXTINF:-1 group-title="Bein v5.3",ar: MBC+.Variety NEW
+http://proiptv.tn:1234/46021434/15839454/1102
+
+#EXTINF:-1 group-title="Bein v5.3",os: OSN.Cinema.1 NEW
+http://proiptv.tn:1234/46021434/15839454/9261
+
+#EXTINF:-1 group-title="Bein v5.3",os: OSN.Cinema.2 NEW
+http://proiptv.tn:1234/46021434/15839454/9262
+
+#EXTINF:-1 group-title="Bein v5.3",os: OSN.Movie NEW
+http://proiptv.tn:1234/46021434/15839454/9264
+
+#EXTINF:-1 group-title="Bein v5.3",os: OSN.Movie.Action NEW
+http://proiptv.tn:1234/46021434/15839454/9265
+
+#EXTINF:-1 group-title="Bein v5.3",os: OSN.Movie.Action.2 NEW
+http://proiptv.tn:1234/46021434/15839454/9266
+
+#EXTINF:-1 group-title="Bein v5.3",os: OSN.Movie.Premiere NEW
+http://proiptv.tn:1234/46021434/15839454/9263
+
+#EXTINF:-1 group-title="Bein v5.3",os: OSN.On.Demand.1 NEW
+http://proiptv.tn:1234/46021434/15839454/900
+
+#EXTINF:-1 group-title="Bein v5.3",os: OSN.On.Demand.2 NEW
+http://proiptv.tn:1234/46021434/15839454/901
+
+#EXTINF:-1 group-title="Bein v5.3",os: OSN.On.Demand.3 NEW
+http://proiptv.tn:1234/46021434/15839454/902
+
+#EXTINF:-1 group-title="Bein v5.3",os: OSN.On.Demand.4 NEW
+http://proiptv.tn:1234/46021434/15839454/903
+
+#EXTINF:-1 group-title="Bein v5.3",MA - ARRYADIA FHD ◉ | 🌟 FREE IPTV WORLD 🌟
+http://naa8.xyz:80/W8L2Z4J/R356148/762859
+
+#EXTINF:-1 group-title="Bein v5.3",MA - ARRYADIA 1 FHD | 🌟 FREE IPTV WORLD 🌟
+http://naa8.xyz:80/W8L2Z4J/R356148/954692
+
+#EXTINF:-1 group-title="Bein v5.3",MA - ARRYADIA HEVC ◉ | 🌟 FREE IPTV WORLD 🌟
+http://naa8.xyz:80/W8L2Z4J/R356148/1056
+
+#EXTINF:-1 group-title="Bein v5.3",MA - ARRYADIA 1 HEVC | 🌟 FREE IPTV WORLD 🌟
+http://naa8.xyz:80/W8L2Z4J/R356148/954690
+
+#EXTINF:-1 group-title="Bein v5.3",MA - ARRYADIA SD | 🌟 FREE IPTV WORLD 🌟
+http://naa8.xyz:80/W8L2Z4J/R356148/762710
+
+#EXTINF:-1 group-title="Bein v5.3",MA - ARRYADIA 1 SD | 🌟 FREE IPTV WORLD 🌟
+http://naa8.xyz:80/W8L2Z4J/R356148/954691
+
+#EXTINF:-1 group-title="Bein v5.3",MA - TNT ARRYADIA FHD¹ | 🌟 FREE IPTV WORLD 🌟
+http://naa8.xyz:80/W8L2Z4J/R356148/762869
+
